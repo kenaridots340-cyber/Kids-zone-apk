@@ -31,6 +31,6 @@ jobs:
           name: kids-zone-photos-apk-and-source
           path: |
             kids-zone-android/app/build/outputs/apk/debug/app-debug.apk
-            KidsZoneAndroid-Source.zip
+            KidsZone-Photos-Source.zip
           if-no-files-found: error
           retention-days: 30
