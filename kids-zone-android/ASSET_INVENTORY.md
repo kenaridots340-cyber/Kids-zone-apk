@@ -1,0 +1,1 @@
+The Android project uses a responsive Cyber Browser home screen inside Android System WebView. The GitHub build includes a contact sheet preview of all nine provided reference images. The accompanying source ZIP supplied in this chat preserves all nine original WebP files separately under app/src/main/assets/images/.
